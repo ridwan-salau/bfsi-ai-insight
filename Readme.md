@@ -104,7 +104,7 @@ Text clustering confirms the segregation. All three clusters are 90%+ social con
 ## Challenges
 
 - **Google News URL decoding**: Google News RSS returns redirect URLs (`news.google.com/rss/articles/...`) rather than actual article URLs. Used `googlenewsdecoder` to extract the real destination from the base64-encoded path.
-- **robots.txt blocking**: Many news sites block bot user-agents. The scraper checks `robots.txt` per domain but proceeds with a warning for educational purposes when blocked.
+- **robots.txt blocking**: Many news sites block bot user-agents. The scraper checks `robots.txt` per domain and skip when blocked.
 - **NER noise**: spaCy extracts a lot of irrelevant ORG entities from general articles (e.g. "Spotify", "YouTube"). Implemented a blocklist and validation heuristics to keep only BFSI-relevant companies.
 - **Hashtag normalization**: Raw Twitter hashtags are inconsistent (#FinTech, #fintech, #FintechNews all mean the same thing). Built a normalization map to canonical topic names.
 
