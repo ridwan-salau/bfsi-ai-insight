@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+scweet_state.db
+.cursorignore
+data/
+output/
+tests/
+notes.txt
+test.py
+task.*

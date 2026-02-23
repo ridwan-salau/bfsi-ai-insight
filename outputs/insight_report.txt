@@ -1,0 +1,83 @@
+======================================================================
+  MISSING MARKET TRUTH — AI in BFSI Insight Report
+======================================================================
+
+Graph: 2036 nodes, 7087 edges
+  Company      779
+  Document     465
+  Person       394
+  Author       358
+  Topic        40
+
+--- Most-discussed topics ---
+  fintech                         (180 docs)
+  ai                              (101 docs)
+  digital banking                 (53 docs)
+  agentic ai                      (30 docs)
+  aml                             (25 docs)
+  risk management                 (23 docs)
+  fraud detection                 (21 docs)
+  generative ai                   (21 docs)
+  stablecoin                      (21 docs)
+  blockchain                      (17 docs)
+
+--- Topic pairs that NEVER co-occur ---
+  'fintech' (180d)  x  'autonomous agents' (3d)
+  'ai' (101d)  x  'chatbot' (9d)
+  'ai' (101d)  x  'kyc' (4d)
+  'ai' (101d)  x  'anti-money laundering' (3d)
+  'ai' (101d)  x  'wealth management' (3d)
+  'ai' (101d)  x  'open banking' (3d)
+
+--- Most-mentioned companies ---
+  FinTech                         (9 mentions)
+  InsurTech                       (9 mentions)
+  Fintech                         (8 mentions)
+  Deloitte                        (7 mentions)
+  FinTechs                        (5 mentions)
+  UTC                             (5 mentions)
+  AML                             (5 mentions)
+  Fed                             (5 mentions)
+
+--- Social vs. News divergence ---
+  Twitter docs: 563, News docs: 96
+
+  Topics Twitter emphasises MORE than news:
+    ai                         social  17.9%  vs  news   0.0%  (+17.9pp)
+    fintech                    social  29.7%  vs  news  13.5%  (+16.1pp)
+    digital banking            social   9.1%  vs  news   2.1%  (+7.0pp)
+    agentic ai                 social   5.2%  vs  news   1.0%  (+4.1pp)
+    insurtech                  social   1.8%  vs  news   0.0%  (+1.8pp)
+
+  Topics news emphasises MORE than Twitter:
+    aml                        news  10.4%  vs  social   2.7%  (-7.8pp)
+    chatbot                    news   6.2%  vs  social   0.5%  (-5.7pp)
+    generative ai              news   7.3%  vs  social   2.5%  (-4.8pp)
+    machine learning           news   5.2%  vs  social   1.2%  (-4.0pp)
+    data privacy               news   4.2%  vs  social   0.5%  (-3.6pp)
+
+--- Text clustering (3 clusters) ---
+  Cluster 0 (125 docs — 124 social, 1 news): 2026, february, https, challenge, feb, ai, january, new
+  Cluster 1 (212 docs — 193 social, 19 news): ai, fintech, financial, banking, agents, https, banks, data
+  Cluster 2 (129 docs — 129 social, 0 news): https, ai, banking, fintech, finance, amp, financial, 2026
+
+======================================================================
+  KEY INSIGHT: THE MISSING MARKET TRUTH
+======================================================================
+
+SOCIAL-NEWS GAP: Twitter users discuss agentic ai, stablecoin significantly more than news outlets cover them. This suggests grassroots awareness of AI risks in BFSI that mainstream media has yet to amplify — a potential demand signal for governance, compliance, and risk-management solutions.
+
+Conversely, news outlets over-index on aml, chatbot, generative ai — topics that generate less organic conversation on social media, indicating a press-driven rather than market-driven narrative.
+
+BLIND SPOT: 'ai' (101 docs) and 'chatbot' (9 docs) are each individually discussed but never appear in the same document. This disconnect suggests an unexplored intersection that could represent unmet market demand.
+
+ECHO CHAMBER: Cluster 0 (2026, february, https, challenge) is 124/125 social — a conversation happening almost entirely on Twitter with no news coverage, suggesting an under-reported emerging narrative.
+
+ECHO CHAMBER: Cluster 1 (ai, fintech, financial, banking) is 193/212 social — a conversation happening almost entirely on Twitter with no news coverage, suggesting an under-reported emerging narrative.
+
+ECHO CHAMBER: Cluster 2 (https, ai, banking, fintech) is 129/129 social — a conversation happening almost entirely on Twitter with no news coverage, suggesting an under-reported emerging narrative.
+
+
+Alignment with demand generation: These gaps represent areas where latent demand exists (visible on social) but supply of content and solutions is thin (absent in news). A gravity-pull strategy could target these blind spots to attract BFSI decision-makers searching for answers the market hasn't provided yet.
+
+======================================================================

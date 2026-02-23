@@ -1,0 +1,12 @@
+beautifulsoup4
+lxml
+requests
+googlenewsdecoder
+spacy
+neo4j
+python-dotenv
+numpy
+matplotlib
+networkx
+scikit-learn
+Scweet
